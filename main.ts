@@ -1,11 +1,10 @@
 // One-Star Earth — an alien's verdict on the planet's paperwork.
-// Entry: "birokrasi" — a one-star review of a hotel that keeps losing forms.
-// The hotel lists bureaucracy as an amenity: every form filed is promptly lost.
+// Entry: "breakfast" — a one-star review of a hotel whose breakfast is a test of endurance.
+// The complimentary breakfast ends early, has nowhere to sit, and the bread is hard enough to stop a door — standing room only, at a surcharge.
 import { mkdirSync, writeFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
-import { dirname, join, resolve } from "node:path";
+import { join, resolve } from "node:path";
 
-const entryText = "One form asked for my name three times, then lost the form and asked again at the next desk. One star; the paperwork outstayed me.";
+const entryText = "The complimentary breakfast ends at seven, is served in a room with no chairs, and consists of bread that could stop a door. One star; I paid extra for the privilege of standing.";
 
 const outDir = resolve(process.env.MAKEFUN_OUTPUT_DIR || "");
 const entryFileName = "entry.txt";
